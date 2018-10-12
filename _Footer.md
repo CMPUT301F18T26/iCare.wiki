@@ -1,1 +1,1 @@
-Copyright (C) 2017 Conor Mcquitt, Zach Drever, Tyler Santos, Tony Qian and Amrinder Grewal
+Copyright (C) 2018 Conor Mcquitt, Zach Drever, Tyler Santos, Tony Qian and Amrinder Grewal
