@@ -1,5 +1,5 @@
-## Table of Content
-________________________________________________________________
+## Table of Content<sup>[*](#user_stories_footnote)</sup>
+
 1. [Task Basics](#task_basics)
 2. [Record Details](#record_details)
 3. [User Profile](#user_profile)
@@ -10,7 +10,6 @@ ________________________________________________________________
 8. [Photographs](#photographs)
 9. [Geolocation and Maps](#geolocation_and_maps)
 10. [Body-locations](#body_locations)
-________________________________________________________________
 
 ## Task Basics <a name="task_basics"></a>
 
@@ -114,3 +113,5 @@ ________________________________________________________________
 - US 11.03.01 As a patient, I should be able to have at least 2 body location pictures.
 
 - US 11.04.01 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
+
+<a name="user_stories_footnote">*</a> User Stories were fetched from the project description provided by Abram Hindle
