@@ -70,5 +70,5 @@
 ## Doctor Record View
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/24.%20Doctor%20Record%20View.png)
 
-## Doctor Record Photo View
+## Record Photo View
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/25.%20Doctor%20Record%20Photo%20View.png)
