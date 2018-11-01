@@ -1,11 +1,14 @@
 ### Milestone 3: Nov 2, 2018
-- [ ] TA Feedback addressed
+- [X] TA Feedback addressed - Talked to TA about the issues he had with our storyboard, we were told he will get back to us on this issue. Added riskier items such as offline mode, server connection to Release Planning.
 - [ ] OOAD Model Skeleton
 - [ ] Unit Test cases for Model completed
-- [ ] Project UML
+- [ ] Project UML - All of the UML for the models and controllers has been created. As we begin to do more work on the project, more elements to the UML will be added as the need for them arises.
 
 ### Milestone 4: Nov 20, 2018
 - [ ] TA Feedback addressed
+- [ ] Finish models for the whole app
+- [ ] Tackle Offline Mode in general
+- [ ] Establish connection and communication with Server
 - [ ] Use Case 1: AddNewProblem
 - [ ] Use Case 2: ViewProblems
 - [ ] Use Case 3: EditProblem
