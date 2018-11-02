@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F18T26/iCare/blob/edab7bad039c246c2c62628ca63b317cf2e3aabb/doc/UML.png)
