@@ -1,8 +1,8 @@
 ### Milestone 3: Nov 2, 2018
 - [X] TA Feedback addressed - Talked to TA about the issues he had with our storyboard, we were told he will get back to us on this issue. Added riskier items such as offline mode, server connection to Release Planning.
-- [ ] OOAD Model Skeleton
-- [ ] Unit Test cases for Model completed
-- [ ] Project UML - All of the UML for the models and controllers has been created. As we begin to do more work on the project, more elements to the UML will be added as the need for them arises.
+- [X] OOAD Model Skeleton - Completed, will most likely change as more work is done.
+- [X] Unit Test cases for Model completed. More tests will be added later.
+- [X] Project UML - All of the UML for the models and controllers has been created. As we begin to do more work on the project, more elements to the UML will be added as the need for them arises.
 
 ### Milestone 4: Nov 20, 2018
 - [ ] TA Feedback addressed
