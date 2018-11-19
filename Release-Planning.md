@@ -5,31 +5,31 @@
 - [X] Project UML - All of the UML for the models and controllers has been created. As we begin to do more work on the project, more elements to the UML will be added as the need for them arises.
 
 ### Milestone 4: Nov 20, 2018
-- [ ] TA Feedback addressed
-- [ ] Finish models for the whole app
-- [ ] Tackle Offline Mode in general
-- [ ] Establish connection and communication with Server
-- [ ] Use Case 1: AddNewProblem
-- [ ] Use Case 2: ViewProblems
-- [ ] Use Case 3: EditProblem
-- [ ] Use Case 5: AddNewRecord
-- [ ] Use Case 6: ViewRecordsAssociatedWithProblem
-- [ ] Use Case 8: AddNewUserAccount
-- [ ] Use Case 21: LogIn 
-- [ ] Use Case 10: ShowContactInformationForUser
+- [X] TA Feedback addressed
+- [X] Finish models for the whole app
+- [X] Establish connection and communication with Server
+- [X] Use Case 1: AddNewProblem
+- [X] Use Case 2: ViewProblems
+- [X] Use Case 3: EditProblem
+- [X] Use Case 4: DeleteProblem
+- [X] Use Case 5: AddNewRecord
+- [X] Use Case 6: ViewRecordsAssociatedWithProblem
+- [X] Use Case 8: AddNewUserAccount
+- [X] Use Case 21: LogIn 
+- [X] Use Case 10: ShowContactInformationForUser
+- [X] Use Case 9: EditContactInformation
 - [ ] Use Case 13: ViewAssignedPatients
 - [ ] Use Case 14: AddNewPatient
-- [ ] Use Case 15: ViewProblemsForPatients
-- [ ] Use Case 16: AddCommentToRecord
 
 ### Milestone 3: Dec 3, 2018
 - [ ] TA Feedback addressed
-- [ ] Use Case 4: DeleteProblem
+- [ ] Tackle Offline Mode in general
 - [ ] Use Case 7: MakeSlideshowOfPhotoRecordsOfProblem
-- [ ] Use Case 9: EditContactInformation
 - [ ] Use Case 17: ViewGeoLocationForRecord
 - [ ] Use Case 18: ViewGeoLocationForAllRecords
 - [ ] Use Case 19: UploadBodyLocationPhotos
 - [ ] Use Case 20: ViewBodyLocationOfRecord
 - [ ] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
 - [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocatioin
+- [ ] Use Case 15: ViewProblemsForPatients
+- [ ] Use Case 16: AddCommentToRecord
