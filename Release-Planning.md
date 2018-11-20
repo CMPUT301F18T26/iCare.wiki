@@ -16,10 +16,10 @@
 - [X] Use Case 6: ViewRecordsAssociatedWithProblem
 - [X] Use Case 8: AddNewUserAccount
 - [X] Use Case 21: LogIn 
-- [X] Use Case 10: ShowContactInformationForUser
+- [X] Use Case 10: ShowContactInformationForUser - Partially done, a user can view their own profile info, but not someone else's profile info. Will be completed in Part 5.
 - [X] Use Case 9: EditContactInformation
-- [ ] Use Case 13: ViewAssignedPatients
-- [ ] Use Case 14: AddNewPatient
+- [X] Use Case 13: ViewAssignedPatients
+- [X] Use Case 14: AddNewPatient
 
 ### Milestone 3: Dec 3, 2018
 - [ ] TA Feedback addressed
