@@ -5,7 +5,7 @@
 - [X] Project UML - All of the UML for the models and controllers has been created. As we begin to do more work on the project, more elements to the UML will be added as the need for them arises.
 
 ### Milestone 4: Nov 20, 2018
-- [X] TA Feedback addressed
+- [X] TA Feedback addressed - Clarification added to the UML diagram, some model tests expanded and tests for intents have been added.
 - [X] Finish models for the whole app
 - [X] Establish connection and communication with Server
 - [X] Use Case 1: AddNewProblem
