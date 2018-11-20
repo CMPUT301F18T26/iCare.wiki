@@ -12,11 +12,11 @@
 - [X] Use Case 2: ViewProblems
 - [X] Use Case 3: EditProblem
 - [X] Use Case 4: DeleteProblem
-- [X] Use Case 5: AddNewRecord
+- [X] Start Use Case 5: AddNewRecord - Started it. Use case partially done, user cannot add images, geolocation or body location
 - [X] Use Case 6: ViewRecordsAssociatedWithProblem
 - [X] Use Case 8: AddNewUserAccount
 - [X] Use Case 21: LogIn 
-- [X] Use Case 10: ShowContactInformationForUser - Partially done, a user can view their own profile info, but not someone else's profile info. Will be completed in Part 5.
+- [X] Start Use Case 10: ShowContactInformationForUser - Started it. Use case partially done, a user can view their own profile info, but not someone else's profile info. Will be completed in Part 5.
 - [X] Use Case 9: EditContactInformation
 - [X] Use Case 13: ViewAssignedPatients
 - [X] Use Case 14: AddNewPatient
@@ -24,6 +24,8 @@
 ### Milestone 3: Dec 3, 2018
 - [ ] TA Feedback addressed
 - [ ] Tackle Offline Mode in general
+- [ ] Finish Use Case 5: AddNewRecord
+- [ ] Finish - Use Case 10: ShowContactInformationForUser
 - [ ] Use Case 7: MakeSlideshowOfPhotoRecordsOfProblem
 - [ ] Use Case 17: ViewGeoLocationForRecord
 - [ ] Use Case 18: ViewGeoLocationForAllRecords
