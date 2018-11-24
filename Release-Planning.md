@@ -33,5 +33,5 @@
 - [ ] Use Case 20: ViewBodyLocationOfRecord
 - [ ] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
 - [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocatioin
-- [ ] Use Case 15: ViewProblemsForPatients
+- [X] Use Case 15: ViewProblemsForPatients
 - [ ] Use Case 16: AddCommentToRecord
