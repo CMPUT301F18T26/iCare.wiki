@@ -32,6 +32,6 @@
 - [ ] Use Case 19: UploadBodyLocationPhotos
 - [ ] Use Case 20: ViewBodyLocationOfRecord
 - [ ] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
-- [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocatioin
+- [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocation
 - [X] Use Case 15: ViewProblemsForPatients
-- [ ] Use Case 16: AddCommentToProblem
+- [X] Use Case 16: AddCommentToProblem
