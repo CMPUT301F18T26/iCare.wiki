@@ -34,4 +34,4 @@
 - [ ] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
 - [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocatioin
 - [X] Use Case 15: ViewProblemsForPatients
-- [ ] Use Case 16: AddCommentToRecord
+- [ ] Use Case 16: AddCommentToProblem
