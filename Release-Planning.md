@@ -26,7 +26,7 @@
 - [ ] Tackle Offline Mode in general
 - [ ] Finish - Use Case 5: AddNewRecord
 - [X] Finish - Use Case 10: ShowContactInformationForUser
-- [ ] Use Case 7: MakeSlideshowOfPhotoRecordsOfProblem
+- [X] Use Case 7: MakeSlideshowOfPhotoRecordsOfProblem
 - [ ] Use Case 17: ViewGeoLocationForRecord
 - [ ] Use Case 18: ViewGeoLocationForAllRecords
 - [ ] Use Case 19: UploadBodyLocationPhotos
