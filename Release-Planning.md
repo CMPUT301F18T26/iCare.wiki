@@ -35,9 +35,9 @@
 - [X] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocation
 - [X] Use Case 15: ViewProblemsForPatients
 - [X] Use Case 16: AddCommentToProblem
-- [X] Use Case 22: [GenerateSingleUseCode](#GenerateSingleUseCode)
-- [ ] Use Case 23: [RemoveBodyLocationPhotos](#RemoveBodyLocationPhotos) - See note below as to why it is not completed
-- [X] Use Case 24: [SystemUsesElasticSearchForServer](#SystemUsesElasticSearchForServer)
+- [X] Use Case 22: GenerateSingleUseCode
+- [ ] Use Case 23: RemoveBodyLocationPhotos - See note below as to why it is not completed
+- [X] Use Case 24: SystemUsesElasticSearchForServer
 
 ### Future:
 - Use Case 19: Use case 19 was not completed because we would need to implement Visual Recognition to see where all the limbs of a user are on a photo and then assign a label to that part of a photo. This is due to the fact that in case a photos change, we can still search by body location on different photos. So, for now, we have implemented a simpler system to select body locations on records.
