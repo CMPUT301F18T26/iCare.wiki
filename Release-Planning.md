@@ -22,16 +22,24 @@
 - [X] Use Case 14: AddNewPatient
 
 ### Milestone 3: Dec 3, 2018
-- [ ] TA Feedback addressed
-- [ ] Tackle Offline Mode in general
-- [ ] Finish - Use Case 5: AddNewRecord
+- [X] TA Feedback addressed - Not much to address, but has been addressed
+- [X] Tackle Offline Mode in general - Finished
+- [X] Finish - Use Case 5: AddNewRecord
 - [X] Finish - Use Case 10: ShowContactInformationForUser
 - [X] Use Case 7: MakeSlideshowOfPhotoRecordsOfProblem
-- [ ] Use Case 17: ViewGeoLocationForRecord
-- [ ] Use Case 18: ViewGeoLocationForAllRecords
-- [ ] Use Case 19: UploadBodyLocationPhotos
-- [ ] Use Case 20: ViewBodyLocationOfRecord
-- [ ] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
-- [ ] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocation
+- [X] Use Case 17: ViewGeoLocationForRecord
+- [X] Use Case 18: ViewGeoLocationForAllRecords
+- [ ] Use Case 19: UploadBodyLocationPhotos  - See note below as to why it is not completed
+- [X] Use Case 20: ViewBodyLocationOfRecord
+- [X] Use Case 11: FetchProblemsAndRecordsWithAllKeywords
+- [X] Use Case 12: FetchProblemsAndRecordsWithKeyWordsAndGeoLocation
 - [X] Use Case 15: ViewProblemsForPatients
 - [X] Use Case 16: AddCommentToProblem
+- [X] Use Case 22: [GenerateSingleUseCode](#GenerateSingleUseCode)
+- [ ] Use Case 23: [RemoveBodyLocationPhotos](#RemoveBodyLocationPhotos) - See note below as to why it is not completed
+- [X] Use Case 24: [SystemUsesElasticSearchForServer](#SystemUsesElasticSearchForServer)
+
+### Future:
+- Use Case 19: Use case 19 was not completed because we would need to implement Visual Recognition to see where all the limbs of a user are on a photo and then assign a label to that part of a photo. This is due to the fact that in case a photos change, we can still search by body location on different photos. So, for now, we have implemented a simpler system to select body locations on records.
+
+- Use Case 23: Can only be implemented after upload body location photos have been implemented.
