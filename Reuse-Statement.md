@@ -28,4 +28,4 @@
 
 [Learned how to convert a bitmap to a base64 string](https://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string)
 
-[Code was used from this link to implement a swipe gestures and tap gestures on image views.](https://stackoverflow.com/questions/11578718/how-to-combine-onclicklistener-and-ontouchlistener-for-an-imagebutton)
+[Code was used from this link to implement swipe gestures and tap gestures on image views.](https://stackoverflow.com/questions/11578718/how-to-combine-onclicklistener-and-ontouchlistener-for-an-imagebutton)
