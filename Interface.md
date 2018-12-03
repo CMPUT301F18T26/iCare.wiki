@@ -47,7 +47,7 @@
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/10.%20Record%20Info%20Add.PNG)
 
 ## View Info For A Record
-![](13. Record Info View.PNG)
+![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/13.%20Record%20Info%20View.PNG)
 
 ## Add Geolocation to a record
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/11.%20Record%20Geolocation%20Add.PNG)
