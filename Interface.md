@@ -70,6 +70,9 @@
 ## Search by Body-Location
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/19.%20Search%20by%20Body%20Location.PNG)
 
+## Search by Geo-Location
+![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/18.%20Search%20by%20Geolcation.PNG)
+
 ## Search Results: Problem
 ![](https://github.com/CMPUT301F18T26/iCare/blob/master/doc/UIMockupAndStoryboardPictures/20.%20Search%20Results%20Problem.PNG)
 
