@@ -14,7 +14,7 @@
 
 [This link was used to see how to display dialog boxed.](https://developer.android.com/guide/topics/ui/dialogs)
 
-[https://stackoverflow.com/questions/4779954/disable-back-button-in-android](The information in this link was used to disable the back button on some activities.)
+[The information in this link was used to disable the back button on some activities.](https://stackoverflow.com/questions/4779954/disable-back-button-in-android)
 
 [Code to have multiple on-click listeners on search for body locations was fetched from this link.](https://stackoverflow.com/questions/25905086/multiple-buttons-onclicklistener-android)
 
